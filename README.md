@@ -9,6 +9,9 @@ MCP servers simplify the execution of a large number of OSINT tools, especially 
 ### Maigret
 [Maigret](https://github.com/BurtTheCoder/mcp-maigret) - A powerful OSINT tool that collects user account information from various public sources
 
+### Xquik
+[Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - MCP server and REST API for X/Twitter search, profile tweets, followers, media, and account monitoring.
+
 ## Network Scanning
 
 ### Shodan
